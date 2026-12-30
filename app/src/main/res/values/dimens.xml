@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="dp480">640px</dimen>
+    <dimen name="dp64">85.4px</dimen>
+    <dimen name="dp6">8px</dimen>
+
+    <dimen name="panel_seekbar_width">@dimen/dp480</dimen>
+    <dimen name="panel_seekbar_height">@dimen/dp64</dimen>
+    <dimen name="panel_seekbar_radius">@dimen/dp6</dimen>
+</resources>

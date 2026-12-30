@@ -1,0 +1,54 @@
+pluginManagement {
+    repositories {
+        //https://developer.aliyun.com/mvn/view
+        maven {
+            url 'https://maven.aliyun.com/repository/central'
+        }
+        maven {
+            url 'https://maven.aliyun.com/repository/gradle-plugin'
+        }
+        maven {
+            url 'https://maven.aliyun.com/repository/google'
+        }
+        maven {
+            url 'https://maven.aliyun.com/repository/jcenter'
+        }
+        maven {
+            url 'https://maven.aliyun.com/repository/public'
+        }
+        mavenCentral()
+        google()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.PREFER_PROJECT)
+    repositories {
+        maven {
+            url 'https://maven.aliyun.com/repository/central'
+        }
+        maven {
+            url 'https://maven.aliyun.com/repository/gradle-plugin'
+        }
+        maven {
+            url 'https://maven.aliyun.com/repository/google'
+        }
+        maven {
+            url 'https://maven.aliyun.com/repository/jcenter'
+        }
+        maven {
+            url 'https://maven.aliyun.com/repository/public'
+        }
+        maven {
+            url "C:/Users/Administrator/.m2/repository"
+        }
+        maven {
+            url 'https://www.jetbrains.com/intellij-repository/releases'
+        }
+        maven {
+            url 'https://cache-redirector.jetbrains.com/intellij-dependencies'
+        }
+        google()
+    }
+}
+rootProject.name = "SingleTest"
+include ':app'

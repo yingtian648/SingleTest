@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+        <TextView
+            android:id="@+id/qrInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="尚未扫描车机二维码" />
+        <Button
+            android:id="@+id/scanQr"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="扫描车机二维码" />
+        <androidx.camera.view.PreviewView
+            android:id="@+id/qrPreview"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:visibility="gone" />
+        <Button
+            android:id="@+id/connectWifi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="重新连接热点" />
+        <Button
+            android:id="@+id/connectSocket"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="连接 Socket" />
+        <Button
+            android:id="@+id/cancelReceive"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="取消接收" />
+        <ProgressBar
+            android:id="@+id/receiveProgress"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100" />
+        <TextView
+            android:id="@+id/shareStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="请扫描车机提供的二维码"
+            android:textIsSelectable="true" />
+    </LinearLayout>
+</ScrollView>

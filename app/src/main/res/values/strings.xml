@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">SingleTest</string>
+    <string name="app_main">主页面</string>
+    <string name="app_second">二级页面</string>
+    <string name="avm_repro_title">模拟全景覆盖</string>
+    <string name="avm_repro_close">关闭模拟全景</string>
+    <string name="avm_repro_invalid_timeout">自动关闭时间必须为 0～60000 毫秒</string>
+    <string name="sr_sim_title">模拟行车 SR</string>
+    <string name="sr_sim_settings_title">模拟全屏设置</string>
+    <string name="sr_sim_help">将本页与地图放入分屏。打开模拟全屏设置，按 Home 返回；重复打开设置，再交换左右位置并重复操作。彩色边框和十字用于观察错位。日志标签：SrSettingsRepro。本页不模拟真实智驾协议或 SR 专用策略。</string>
+    <string name="sr_sim_open_settings">打开模拟全屏设置</string>
+    <string name="sr_sim_settings_help">模拟不可缩放的全屏设置页。使用系统 Home 返回，或点击下方按钮结束本页；也可从应用列表再次打开此页。</string>
+    <string name="sr_sim_close_settings">关闭设置</string>
+    <string name="sharedUserId" translatable="false">android.uid.system</string>
+    <string name="split_repro_title">分屏问题复现</string>
+    <string name="split_repro_help">仅在测试车机上使用。\n先将本页与地图放入两侧分屏，再触发操作。退后台模拟 CarPlay 点击 GAC 的 moveTaskToBack 路径，不发送 HOME，也不模拟 CarPlay 协议。\n连续测试：退后台后重新从应用列表打开本页，再触发一次。修复后地图应保持 3x，不应进入壁纸。\n任务移除、闪退和进程退出用于验证隐藏侧车模/SR 恢复；恢复后拖动分隔条检查能否展开。自动触发仅执行一次，切后台会取消等待中的操作。\n本页使用独立任务和 :split_repro 进程，不退出原相机测试进程。日志标签：shihuademo&gt;&gt;SplitRepro。</string>
+    <string name="split_repro_delay_hint">触发延迟（0～30000 毫秒）</string>
+    <string name="split_repro_back">模拟 GAC：任务退后台</string>
+    <string name="split_repro_finish">仅结束当前 Activity：finish</string>
+    <string name="split_repro_remove">移除整个任务：finishAndRemoveTask</string>
+    <string name="split_repro_crash">模拟闪退：未捕获异常</string>
+    <string name="split_repro_kill">退出当前测试进程：killProcess</string>
+    <string name="split_repro_cancel">取消等待中的操作</string>
+    <string name="split_repro_confirm_title">确认退出复现进程</string>
+    <string name="split_repro_confirm_message">将故意使本复现页的独立进程闪退或退出，用于验证分屏恢复。请确保地图在另一侧且仅在测试车机操作。</string>
+    <string name="split_repro_invalid_delay">延迟必须为 0～30000 毫秒的整数</string>
+    <string name="split_repro_invalid_action">不支持的复现操作：%1$s</string>
+    <string name="split_repro_not_split">操作未执行：请先将本页与地图放入分屏，再触发测试</string>
+    <string name="split_repro_back_failed">moveTaskToBack 返回 false，未完成退后台</string>
+    <string name="split_repro_schedule_failed">无法提交延迟操作，请重新打开复现页</string>
+    <string name="split_repro_scheduled">%1$s 将在 %2$d 毫秒后触发</string>
+    <string name="split_repro_aa_focus">模拟 AA 请求导航焦点</string>
+    <string name="split_repro_release_aa_focus">释放模拟 AA 导航焦点</string>
+    <string name="split_repro_app_focus_not_connected">CarAppFocus 服务未连接，请稍后重试</string>
+    <string name="split_repro_app_focus_request_failed">导航焦点请求失败，result=%1$d</string>
+    <string name="split_repro_speed_title">行车限制</string>
+    <string name="split_repro_speed_message">行车过程中不建议观看视频。点击关闭页面，模拟弹框退场时退出右侧应用。</string>
+    <string name="split_repro_speed_close">关闭页面</string>
+    <string name="split_repro_dialog_no_token">无法显示弹框：Activity 窗口尚未就绪</string>
+    <string name="split_repro_dialog_no_window">无法显示弹框：弹框窗口创建失败</string>
+
+    <string name="share_login_hint">请先登录车主账号后重试</string>
+    <string name="share_max_files_hint">单次最多支持分享%s个图片和视频</string>
+    <string name="share_unsupported_folder_hint">暂不支持分享文件夹</string>
+    <string name="share_transferred_hint">文件已成功分享至手机</string>
+    <string name="share_transferred_error_hint">文件传输中断，请重试</string>
+    <string name="share_transferred_file_error_hint">部分文件损坏，请重试</string>
+    <string name="share_file_working_hint">已处于图片/视频分享进程，请完成后重试</string>
+
+    <string name="share_connect_dialog_title">文件传输中</string>
+    <string name="share_connect_dialog_scan_hint">请打开「埃安」APP扫码</string>
+    <string name="share_connect_dialog_support_hint">仅支持可用Wi-Fi 5GHz频段的移动设备进行文件传输</string>
+    <string name="share_connect_dialog_cancel">取消</string>
+
+    <string name="share_transfer_dialog_title">文件传输中</string>
+    <string name="share_transfer_dialog_remaining_time">剩余%ss</string>
+    <string name="share_transfer_dialog_file_count">%1$s/%2$s个</string>
+    <string name="share_transfer_dialog_cancel">取消</string>
+</resources>

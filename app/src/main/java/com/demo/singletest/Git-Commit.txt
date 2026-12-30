@@ -1,0 +1,169 @@
+星河提交类型：feat,fix,docs,style,refactor,test,chore,perf,build,log,ci,sync
+            特性、修复、文档、样式、重构、测试、杂项、性能、构建、日志、持续集成、同步
+
+接受梳理，更新分析进展：
+【问题现象】XX
+【分析结论】XX
+
+自测验证时，填写comments：
+【问题现象】XX
+【分析结论】XX
+【自测结论】XX
+【自测试版本】XX
+【代码链接】XX
+【测试备注】自测证据
+
+转出问题时，填写转出原因：
+【问题现象】XX
+【分析结论】XX
+【下一步计划】XX
+【分析备注】XX
+
+fix[我的车]: 性能优化-优化智能辅助驾驶弹框显示隐藏逻辑
+test pass
+influence none
+fid none
+span none
+level none
+
+fix[AOSP/AMS]: 调整返回手势导致回到桌面的问题.
+rootcause: 调整返回手势导致回到桌面的问题.
+solution: 调整返回手势导致回到桌面的问题.
+product: AY5TM
+span: none
+build: mpass
+test: upass
+fid: http://zentao.gxatek.com:20080/bug-view-1494261.html
+level: none
+influence: 返回手势
+dependence: none
+testcase: 按bug复测
+
+feat[CarSyncShare]: 广丰平台需求合并入主线.
+rootcause: 广丰平台需求合并入主线.
+solution:
+1.添加读取广丰配置功能.
+2.广丰平台移除账号验证.
+3.添加手机端取消分享后可继续分享功能.
+product: AY5TM
+span: none
+build: mpass
+test: upass
+fid: https://project.feishu.cn/xos3/rdtask_1/detail/7265039465
+level: none
+influence: DVR
+dependence: none
+testcase: 按需求测试.
+
+fix[splitscreen]: 修复冻屏windowtoken未正确释放问题.
+rootcause: 准备进入分屏前每次请求先申请冻屏windowtoken,依赖动画回调释放,而在启动存在pending时会覆盖待处理请求,这些路径可能使对应令牌没有释放机会，导致未移除冻屏.
+solution: 让每次申请的冻屏windowtoken在请求被覆盖、拒绝、转场取消及正常完成时都能且仅能释放一次.
+product: T75
+span: T75
+build: mpass
+test: upass
+fid: http://zentao.gxatek.com:20080/bug-view-1515203.html
+level: none
+influence: 分屏
+dependence: none
+testcase: 按bug单复测
+
+fix[AOSP/WMS]: 调整分屏界面直角问题.
+rootcause: 圆角未设置给所有分屏界面子页面.
+solution: 将圆角设置给所有分屏界面子页面.
+product: AY5TM
+span: none
+build: mpass
+test: upass
+fid: http://zentao.gxatek.com:20080/bug-view-1503437.html
+level: none
+influence: 分屏
+dependence: none
+testcase: 按bug单复测
+
+fix[CarTransition]: AA地图应保持与CarPlay地图相同权限，可以中止车载导航.
+rootcause: AA地图导航没法中止车载导航.
+solution: AA地图应保持与CarPlay地图相同权限，可以中止车载导航.
+product: T75G1
+span: T75,AY5TM
+build: mpass
+test: upass
+fid: http://zentao.gxatek.com:20080/bug-view-1516126.html
+level: none
+influence: AndroidAuto
+dependence: none
+testcase: 按bug测试
+
+fix[AOSP/WMS]: 修复旧finishTransaction可能写回原右侧的位置，导致左侧黑屏问题.
+rootcause: 新布局先把车模页扩成全屏,旧转场随后结束,旧finishTransaction写回原右侧的位置,左侧地图已迁出,车控又没有真正覆盖左侧,导致左侧露黑.
+solution: 修复旧finishTransaction可能写回原右侧的位置，导致左侧黑屏问题.
+product: T75
+span: none
+build: mpass
+test: upass
+fid: http://zentao.gxatek.com:20080/bug-view-1509750.html
+level: none
+influence: 分屏
+dependence: none
+testcase: 车模和地图分屏-在底部栏打开我的车-右侧滑动返回-预期回到分屏页.
+
+[ID]: CDCHALO-39735
+[Submission Type]: Bug
+[Project]: HALO
+[Module]: CarPower
+[Countermeasure Issue]: Add FNV3 hotspot adaptation.
+[Cause]: Add FNV3 hotspot adaptation.
+[Modification Method]: Add FNV3 hotspot adaptation.
+[Modifier]: shihua.liu
+[ExtendID]: FORDHALO-6798
+
+[ID]: CDCHALO-44456
+[Submission Type]: Bug
+[Project]: HALO
+[Module]: CarPower
+[Countermeasure Issue]: Adjust the Bluetooth switch logic.
+[Cause]: Adjust the Bluetooth switch logic.
+[Modification Method]: Adjust the Bluetooth switch logic.
+[Modifier]: shihua.liu
+[ExtendID]: FORDHALO-9129
+
+
+提交到远程，并创建远程分支FCIHALO-783_FCPMS_FIX_DCV0
+git push -u github FCIHALO-805-FCPMS
+ -f 强制提交到远程github的FCIHALO-783_FCPMS_FIX分支
+git push -f  github FCIHALO-789-FCPMS
+
+[ID]: CDCHALO-53403
+[Submission Type]: Bug
+[Project]: HALO
+[Module]: CarPower
+[Countermeasure Issue]: fix build null error.
+[Cause]: fix build null error.
+[Modification Method]: fix build null error.
+[Modifier]: shihua.liu
+[ExtendID]: none
+
+
+多行注释
+git commit -m "Description:调整SystemUI图标."$'\n'"JiraID:NA"$'\n'"Module:SystemUI"$'\n'"Bug or feature:Bug"$'\n'"Team:FW"$'\n'"Test:pass"
+
+fix[模块]: 解决什么问题.
+rootcause: 问题原因.
+solution: 解决方式.
+product: 填入配置中的product
+span: none
+build: mpass
+test: upass
+fid: 问题单连接
+level: none
+influence: 影响模块
+dependence: none
+testcase: 测试方式
+
+Description:调整SystemUI依赖包.
+JiraID:NA
+Module:SystemUI
+Bug or feature:feature
+Team:FW
+Test:pass
+

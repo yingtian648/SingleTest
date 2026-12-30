@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">SingleTest</string>
+    <string name="avm_repro_title">Simulated AVM overlay</string>
+    <string name="avm_repro_close">Close simulated AVM</string>
+    <string name="avm_repro_invalid_timeout">Auto-close time must be between 0 and 60000 ms</string>
+    <string name="sr_sim_title">Simulated driving SR</string>
+    <string name="sr_sim_settings_title">Simulated fullscreen settings</string>
+    <string name="sr_sim_help">Place this page and the map in split screen. Open simulated fullscreen settings, press Home, repeat, then swap sides and repeat. The colored border and crosshair make displacement visible. Log tag: SrSettingsRepro. This does not emulate the real driving app or SR-specific policy.</string>
+    <string name="sr_sim_open_settings">Open simulated fullscreen settings</string>
+    <string name="sr_sim_settings_help">This is a non-resizable fullscreen settings page. Press system Home to return, or close this page below. It can also be reopened from the app list.</string>
+    <string name="sr_sim_close_settings">Close settings</string>
+    <string name="split_repro_title">Split-screen reproduction</string>
+    <string name="split_repro_help">Test head units only.\nPlace this page and the map in opposite split-screen stages before triggering an action. Backgrounding reproduces the moveTaskToBack path used by the CarPlay GAC button, without sending HOME or simulating the CarPlay protocol.\nRepeat: reopen this page from the app list after backgrounding, then trigger again. With the fix, the map should remain at 3x rather than showing wallpaper.\nTask removal, crash and process exit test hidden-stage car model/SR recovery. Drag the divider afterwards to verify the stage can expand. Automated actions run once; backgrounding cancels pending actions.\nThis page uses a separate task and :split_repro process; it does not exit the original camera test process. Log tag: shihuademo&gt;&gt;SplitRepro.</string>
+    <string name="split_repro_delay_hint">Delay (0-30000 milliseconds)</string>
+    <string name="split_repro_back">Simulate GAC: move task to background</string>
+    <string name="split_repro_finish">Finish current Activity</string>
+    <string name="split_repro_remove">Remove entire task: finishAndRemoveTask</string>
+    <string name="split_repro_crash">Simulate crash: uncaught exception</string>
+    <string name="split_repro_kill">Exit this test process: killProcess</string>
+    <string name="split_repro_cancel">Cancel pending action</string>
+    <string name="split_repro_confirm_title">Confirm reproduction process exit</string>
+    <string name="split_repro_confirm_message">This intentionally crashes or exits the separate reproduction process to test split-screen recovery. Ensure the map is in the opposite stage and use a test head unit only.</string>
+    <string name="split_repro_invalid_delay">Delay must be an integer from 0 to 30000 milliseconds</string>
+    <string name="split_repro_invalid_action">Unsupported reproduction action: %1$s</string>
+    <string name="split_repro_not_split">Not executed: place this page and the map in split screen first</string>
+    <string name="split_repro_back_failed">moveTaskToBack returned false; backgrounding failed</string>
+    <string name="split_repro_schedule_failed">Cannot schedule the action; reopen this page</string>
+    <string name="split_repro_scheduled">%1$s will execute in %2$d milliseconds</string>
+    <string name="split_repro_aa_focus">Simulate AA navigation focus request</string>
+    <string name="split_repro_release_aa_focus">Release simulated AA navigation focus</string>
+    <string name="split_repro_app_focus_not_connected">CarAppFocus service is not connected. Try again shortly.</string>
+    <string name="split_repro_app_focus_request_failed">Navigation focus request failed, result=%1$d</string>
+    <string name="split_repro_speed_title">Driving restriction</string>
+    <string name="split_repro_speed_message">Watching video while driving is not recommended. Close this page to reproduce the dialog exit during split-screen transition.</string>
+    <string name="split_repro_speed_close">Close page</string>
+    <string name="split_repro_dialog_no_token">Cannot show the dialog: Activity window is not ready</string>
+    <string name="split_repro_dialog_no_window">Cannot show the dialog: dialog window creation failed</string>
+    <string name="share_login_hint">Log in to the owner\'s account and try again.</string>
+    <string name="share_max_files_hint">Shares up to %s images or videos at a time.</string>
+    <string name="share_unsupported_folder_hint">Sharing folders is currently not supported</string>
+    <string name="share_transferred_hint">File shared to phone successfully.</string>
+    <string name="share_transferred_error_hint">File transfer interrupted, try again.</string>
+    <string name="share_transferred_file_error_hint">Some files corrupted, try again.</string>
+    <string name="share_file_working_hint">Already in images/videos sharing, complete and try again.</string>
+</resources>
